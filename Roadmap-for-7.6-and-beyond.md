@@ -1,9 +1,8 @@
 I am currently working on the following features:
 
-1. **password-based key derivation**  
-This is almost ready, and I will soon submit a pull request. **DONE**
+1. **password-based key derivation** [**DONE**]
 
-2. **hash-based key derivation**
+2. **hash-based key derivation**  
 This is almost ready, and I will soon submit a pull request.
 
 3. **authenticated encryption**  
