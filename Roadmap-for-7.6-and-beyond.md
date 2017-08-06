@@ -1,12 +1,15 @@
 I am currently working on the following features:
 
 1. **password-based key derivation**  
+This is almost ready, and I will soon submit a pull request. **DONE**
+
+2. **hash-based key derivation**
 This is almost ready, and I will soon submit a pull request.
 
-2. **authenticated encryption**  
+3. **authenticated encryption**  
 This builds upon #111, which I would like to (ideally) merge first.
 
-Both features will definitely be ready for&nbsp;7.6.
+These features will definitely be ready for&nbsp;7.6.
 
 For the next development series, I will implement:
 
