@@ -2,8 +2,7 @@ I am currently working on the following features:
 
 1. **password-based key derivation** [**DONE**]
 
-2. **hash-based key derivation**  
-This is almost ready, and I will soon submit a pull request.
+2. **HMAC-based key derivation (HKDF)** [**DONE**]
 
 3. **authenticated encryption**  
 This builds upon #111, which I would like to (ideally) merge first.
