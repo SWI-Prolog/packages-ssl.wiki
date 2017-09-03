@@ -4,10 +4,9 @@ I am currently working on the following features:
 
 2. **HMAC-based key derivation (HKDF)** [**DONE**]
 
-3. **authenticated encryption**  
-This builds upon #111, which I would like to (ideally) merge first.
+3. **authenticated encryption** [**DONE**]
 
-These features will definitely be ready for&nbsp;7.6.
+&rightarrow; Ready for 7.6.0 !
 
 For the next development series, I will implement:
 
