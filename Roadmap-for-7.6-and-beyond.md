@@ -19,5 +19,8 @@ This will allow us to create self-signed certificates from SWI-Prolog itself.
 - **DTLS**  
 Please let me know if you are interested in this.
 
+- **EdDSA**  
+An important new signature algorithm with several desirable properties.
+
 Other features are implemented as they become requested. If you need a feature urgently, please file an&nbsp;issue.
   
