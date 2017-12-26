@@ -13,6 +13,9 @@ For the next development series, I will work on:
 - **incremental encryption**  
 This will allow us to encrypt large&nbsp;files with `library(crypto)`.
 
+- **AEAD**  
+Authenticated encryption with associated data. This can work together nicely with the new&nbsp;API for incremental encryption.
+
 - **cipher introspection**  
 There will be a predicate such as `crypto_cipher_property/2` to obtain the length of keys and IVs of ciphers, whether or not they are authenticated etc.
 
